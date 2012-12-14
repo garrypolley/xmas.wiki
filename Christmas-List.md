@@ -8,3 +8,9 @@ Welcome to the xmas wiki for Garry.
   * http://pragprog.com/book/bhh5/html5-and-css3
 
 * [Kindle](http://www.amazon.com/gp/product/B008UB7DU6/)
+* Watch
+* iTunes gift card
+* [Electric Toothbrush](http://www.amazon.com/Professional-Precision-Rechargeable-Electric-Toothbrush/dp/B008PEMOV6/ref=sr_1_4?s=hpc&ie=UTF8&qid=1355517779&sr=1-4&keywords=electric+toothbrush)
+
+
+Note none of these have to be what is listed, they are just suggestions.  
