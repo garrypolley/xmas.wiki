@@ -14,6 +14,7 @@ Welcome to the xmas wiki for Garry.
 * [Head Phones for work/home](http://www.sennheiserusa.com/over-ear-headphones-highest-quality-headphones_004465)
 * [Noise Canceling head phones](http://www.sennheiserusa.com/noise-cancelling-headphones-stereo-500643)
 * [Awesome philips multi color LED lights bulb set](http://store.apple.com/us/product/HA779VC/A/philips-hue-connected-bulb-starter-pack)
+  * [Also on amazon](http://www.amazon.com/Philips-Connected-Bulb-Starter-Pack/dp/B00A4EUUO8)
 
 
 Note none of these have to be what is listed, they are just suggestions.  
