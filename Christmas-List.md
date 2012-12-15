@@ -11,6 +11,9 @@ Welcome to the xmas wiki for Garry.
 * Watch
 * iTunes gift card
 * [Electric Toothbrush](http://www.amazon.com/Professional-Precision-Rechargeable-Electric-Toothbrush/dp/B008PEMOV6/ref=sr_1_4?s=hpc&ie=UTF8&qid=1355517779&sr=1-4&keywords=electric+toothbrush)
+* [Head Phones for work/home](http://www.sennheiserusa.com/over-ear-headphones-highest-quality-headphones_004465)
+* [Noise Canceling head phones](http://www.sennheiserusa.com/noise-cancelling-headphones-stereo-500643)
+* [Awesome philips multi color LED lights bulb set](http://store.apple.com/us/product/HA779VC/A/philips-hue-connected-bulb-starter-pack)
 
 
 Note none of these have to be what is listed, they are just suggestions.  
