@@ -15,7 +15,7 @@ Welcome to the xmas wiki for Garry.
 * [Noise Canceling head phones](http://www.sennheiserusa.com/noise-cancelling-headphones-stereo-500643)
 * [Awesome philips multi color LED lights bulb set](http://store.apple.com/us/product/HA779VC/A/philips-hue-connected-bulb-starter-pack)
   * [Also on amazon](http://www.amazon.com/Philips-Connected-Bulb-Starter-Pack/dp/B00A4EUUO8)
-*Stuff from think geek
+* Stuff from think geek
   * [Cool page](http://www.thinkgeek.com/geektoys/)
   * [Tea Infuser](http://www.thinkgeek.com/product/f01d/?pfm=caffeine_newest_f01d_3#tabs)
   * [Brew Rootbear](http://www.thinkgeek.com/product/e86c/)
