@@ -24,6 +24,7 @@ Welcome to the xmas wiki for Garry.
   * [Portable Charger](http://www.thinkgeek.com/product/ceca/#tabs)
 
 * [Computer and Dust Cleaner](http://www.thinkgeek.com/product/f162/#tabs)
+* Lunch box
 
 
 Note none of these have to be what is listed, they are just suggestions.  
