@@ -26,5 +26,6 @@ Welcome to the xmas wiki for Garry.
 * [Computer and Dust Cleaner](http://www.thinkgeek.com/product/f162/#tabs)
 * Lunch box
 * [Cool Hoodie](http://www.thinkgeek.com/product/f000/)
+* [No longer lose Stuff](http://www.businessinsider.com/snapnfind-indiegogo-project-2012-12?utm_source=twitterfeed&utm_medium=linkedin&utm_campaign=Feed%3A+businessinsider+%28Business+Insider%29)
 
 Note none of these have to be what is listed, they are just suggestions.  
