@@ -35,4 +35,15 @@ The parts are specific to the link above for the coolest gaming PC ever (well cu
 ## [Jelly Beans](http://www2.costco.com/Browse/Product.aspx?prodid=10251154&whse=BD_823&topnav=b&cat=10011&hierPath=9894*10011*&lang=en-US)
 ![jelly belly](http://content.costco.com/Images/Content/Product/12173b.jpg)
 
+## [Bacon](http://www2.costco.com/Browse/Product.aspx?Prodid=10275922&whse=bd_827&Ne=4000000&eCat=bd_827|11122|11277|11999&N=4007680&Mo=9&pos=0&No=8&Nr=P_CatalogName:BD_827&cat=11999&Ns=P_Price|1||P_SignDesc1&lang=en-US&Sp=C&ec=BD_827-EC4465-Cat11122&topnav=bdoff)
+![bacon](http://content.costco.com/Images/Content/Product/10500b.jpg)
+
+## [Digital Camera](http://www.amazon.com/Olympus-Stylus-Digital-Camera-Optical/dp/B00AQ2BV0U)
+![Camera Image](http://ecx.images-amazon.com/images/I/41GYwJA%2Br2L.jpg)
+
+## [Kitchen Knives](http://www.amazon.com/Ginsu-Chikara-8-Piece-Stainless-Bamboo/dp/B0016J4230)
+![knives](http://ecx.images-amazon.com/images/I/413253UfQML._SY355_.jpg)
+
+
+
 Note none of these have to be what is listed, they are just suggestions.  
