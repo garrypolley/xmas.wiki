@@ -15,7 +15,9 @@ Welcome to the xmas wiki for Garry.
 ### [Also on amazon](http://www.amazon.com/Philips-Connected-Bulb-Starter-Pack/dp/B00A4EUUO8)
 ![LED lights](http://store.storeimages.cdn-apple.com/3656/as-images.apple.com/is/image/AppleInc/HA779_AV2?wid=800&hei=800&fmt=jpeg&qlt=95&op_sharpen=0&resMode=bicub&op_usm=0.5,0.5,0,0&iccEmbed=0&layer=comp&.v=1368837257726)
 
-* [Computer and Dust Cleaner](http://www.thinkgeek.com/product/f162/#tabs)
-* [No longer lose Stuff](https://www.sticknfind.com/)
+## [Computer and Dust Cleaner](http://www.thinkgeek.com/product/f162/#tabs)
+![cleaner](http://a.tgcdn.net/images/products/frontsquare/f162_hurricane2_canless_air_system.jpg)
+## [No longer lose Stuff](https://www.sticknfind.com/)
+![stick and find](https://www.sticknfind.com/Files/Products/df9e7d9d-5a27-4736-b24d-9ad3cb9923ea.jpg)
 
 Note none of these have to be what is listed, they are just suggestions.  
