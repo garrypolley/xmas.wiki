@@ -44,6 +44,10 @@ The parts are specific to the link above for the coolest gaming PC ever (well cu
 ## [Kitchen Knives](http://www.amazon.com/Ginsu-Chikara-8-Piece-Stainless-Bamboo/dp/B0016J4230)
 ![knives](http://ecx.images-amazon.com/images/I/413253UfQML._SY355_.jpg)
 
+## [Wet Dry Vac](http://www.homedepot.com/catalog/productImages/1000/e8/e8063a0a-2f30-4830-b8bc-7f99bd8304d8_1000.jpg)
+![wet dry vac](http://www.homedepot.com/catalog/productImages/1000/e8/e8063a0a-2f30-4830-b8bc-7f99bd8304d8_1000.jpg)
+
+
 
 
 Note none of these have to be what is listed, they are just suggestions.  
