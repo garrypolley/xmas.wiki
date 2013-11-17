@@ -32,4 +32,7 @@ Welcome to the Christmas List wiki for Garry.
 The parts are specific to the link above for the coolest gaming PC ever (well currently).
 ![pc tower](https://ssl-images.newegg.com/ProductImageCompressAll/11-146-100-02.jpg) 
 
+## [Jelly Beans](http://www2.costco.com/Browse/Product.aspx?prodid=10251154&whse=BD_823&topnav=b&cat=10011&hierPath=9894*10011*&lang=en-US)
+![jelly belly](http://content.costco.com/Images/Content/Product/12173b.jpg)
+
 Note none of these have to be what is listed, they are just suggestions.  
