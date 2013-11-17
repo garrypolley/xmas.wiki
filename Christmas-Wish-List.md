@@ -22,6 +22,7 @@ Welcome to the Christmas List wiki for Garry.
 ## [No longer lose Stuff](https://www.sticknfind.com/)
 ![stick and find](https://www.sticknfind.com/Files/Products/df9e7d9d-5a27-4736-b24d-9ad3cb9923ea.jpg)
 
-## [iPad with 4G]()
+## [iPad with 4G](http://store.apple.com/us/buy-ipad/ipad-air)
+![ipad](http://i.imgur.com/ss1kAPd.png)
 
 Note none of these have to be what is listed, they are just suggestions.  
