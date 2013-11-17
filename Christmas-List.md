@@ -47,6 +47,9 @@ The parts are specific to the link above for the coolest gaming PC ever (well cu
 ## [Wet Dry Vac](http://www.homedepot.com/catalog/productImages/1000/e8/e8063a0a-2f30-4830-b8bc-7f99bd8304d8_1000.jpg)
 ![wet dry vac](http://www.homedepot.com/catalog/productImages/1000/e8/e8063a0a-2f30-4830-b8bc-7f99bd8304d8_1000.jpg)
 
+## [Nordstrom Rack giftcard](http://shop.nordstrom.com/s/nordstrom-rack-classic-green-dot-gift-card/3311633)
+![gift card](http://g.nordstromimage.com/imagegallery/store/product/Large/13/_6939113.jpg)
+
 
 
 
