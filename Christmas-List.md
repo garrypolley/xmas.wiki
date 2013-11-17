@@ -22,8 +22,11 @@ Welcome to the Christmas List wiki for Garry.
 ## [No longer lose Stuff](https://www.sticknfind.com/)
 ![stick and find](https://www.sticknfind.com/Files/Products/df9e7d9d-5a27-4736-b24d-9ad3cb9923ea.jpg)
 
-## [iPad with 4G](http://store.apple.com/us/buy-ipad/ipad-air)
+## [iPad air with 4G](http://store.apple.com/us/buy-ipad/ipad-air)
 ![ipad](http://i.imgur.com/ss1kAPd.png)
+
+## [Kindle Fire](http://www.amazon.com/gp/product/B00BHJRYYS/ref=kin_comp_dk_a_txt)
+![kindle fire](http://g-ecx.images-amazon.com/images/G/01/kindle/dp/2013/KA/ka-slate-02-lg._V355703925_.jpg)
 
 ## [Mac Pro](http://www.apple.com/mac-pro/specs/#buystrip)
 ![inside of mac pro](http://images.apple.com/mac-pro/images/static/memory_2x.jpg)
