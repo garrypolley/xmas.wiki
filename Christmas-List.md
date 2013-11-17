@@ -44,8 +44,8 @@ The parts are specific to the link above for the coolest gaming PC ever (well cu
 ## [Kitchen Knives](http://www.amazon.com/Ginsu-Chikara-8-Piece-Stainless-Bamboo/dp/B0016J4230)
 ![knives](http://ecx.images-amazon.com/images/I/413253UfQML._SY355_.jpg)
 
-## [Wet Dry Vac](http://www.homedepot.com/catalog/productImages/1000/e8/e8063a0a-2f30-4830-b8bc-7f99bd8304d8_1000.jpg)
-![wet dry vac](http://www.homedepot.com/catalog/productImages/1000/e8/e8063a0a-2f30-4830-b8bc-7f99bd8304d8_1000.jpg)
+## Wet Dry Vac [1](http://www.homedepot.com/catalog/productImages/1000/e8/e8063a0a-2f30-4830-b8bc-7f99bd8304d8_1000.jpg) or [2](http://www.homedepot.com/p/RIDGID-16-Gal-Wet-Dry-Vac-WD1851/100638360#.UokQ_ZTSMlM)
+![wet dry vac](http://www.homedepot.com/catalog/productImages/1000/7d/7d0d16b4-c2a6-4269-aa67-1091de6db179_1000.jpg)
 
 ## [Nordstrom Rack giftcard](http://shop.nordstrom.com/s/nordstrom-rack-classic-green-dot-gift-card/3311633)
 ![gift card](http://g.nordstromimage.com/imagegallery/store/product/Large/13/_6939113.jpg)
