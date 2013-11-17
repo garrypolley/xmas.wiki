@@ -28,4 +28,8 @@ Welcome to the Christmas List wiki for Garry.
 ## [Mac Pro](http://www.apple.com/mac-pro/specs/#buystrip)
 ![inside of mac pro](http://images.apple.com/mac-pro/images/static/memory_2x.jpg)
 
+## [Computer parts](https://secure.newegg.com/WishList/MySavedWishDetail.aspx?ID=20719191)
+The parts are specific to the link above for the coolest gaming PC ever (well currently).
+![pc tower](https://ssl-images.newegg.com/ProductImageCompressAll/11-146-100-02.jpg) 
+
 Note none of these have to be what is listed, they are just suggestions.  
