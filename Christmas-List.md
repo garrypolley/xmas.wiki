@@ -78,5 +78,7 @@ The parts are specific to the link above for the coolest gaming PC ever (well cu
 ![big one](http://images.monoprice.com/productmediumimages/92891.jpg)
 ![cool one](http://images.monoprice.com/productmediumimages/92901.jpg)
 
+## [Ninja Blender](http://www.homedepot.com/p/Ninja-Master-Prep-Pro-48-oz-Blender-QB1004/202569141#.Upo6I2RDvDg)
+![ninja blender](http://www.homedepot.com/catalog/productImages/1000/28/287d5bb3-0312-4acb-8ab5-a2ffa942fa90_1000.jpg)
 
 Note none of these have to be what is listed, they are just suggestions.  
