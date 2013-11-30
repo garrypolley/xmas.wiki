@@ -62,6 +62,11 @@ The parts are specific to the link above for the coolest gaming PC ever (well cu
 ## [Sodas](http://www.boylanbottling.com/cane-sugar-sodas/)
 ![soda](http://www.boylanbottling.com/wp-content/uploads/2012/10/creamy-red-birth-beer-150x168.jpg)
 
+## [1-2 50 foot HDMI+Ethernet Cable](http://www.monoprice.com/Product?c_id=102&cp_id=10250&cs_id=1025005&p_id=6052&seq=1&format=2)
+![hdmi cord](http://images.monoprice.com/productmediumimages/60521.jpg)
+
+## [2-5 10 foot HDMI+Ethernet Cables](http://www.monoprice.com/Product?c_id=102&cp_id=10250&cs_id=1025502&p_id=9304&seq=1&format=2)
+![hdmi cords](http://images.monoprice.com/productmediumimages/93041.jpg)
 
 
 
