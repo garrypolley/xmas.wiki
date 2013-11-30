@@ -74,5 +74,9 @@ The parts are specific to the link above for the coolest gaming PC ever (well cu
 ## [2 to 5 --  5 foot ethernet cords](http://www.monoprice.com/Product?c_id=102&cp_id=10232&cs_id=1023206&p_id=3426&seq=1&format=2)
 ![ethernet cord](http://images.monoprice.com/productmediumimages/50261.jpg)
 
+## A few surge protectors this [one](http://www.monoprice.com/Product/?c_id=109&cp_id=10912&cs_id=1091201&p_id=9290&seq=1&format=2#description) or this [one](http://www.monoprice.com/Product/?c_id=109&cp_id=10912&cs_id=1091201&p_id=9289&seq=1&format=2#description)
+![big one](http://images.monoprice.com/productmediumimages/92891.jpg)
+![cool one](http://images.monoprice.com/productmediumimages/92901.jpg)
+
 
 Note none of these have to be what is listed, they are just suggestions.  
