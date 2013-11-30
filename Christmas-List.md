@@ -62,12 +62,17 @@ The parts are specific to the link above for the coolest gaming PC ever (well cu
 ## [Sodas](http://www.boylanbottling.com/cane-sugar-sodas/)
 ![soda](http://www.boylanbottling.com/wp-content/uploads/2012/10/creamy-red-birth-beer-150x168.jpg)
 
-## [1 or 2 50 foot HDMI+Ethernet Cables](http://www.monoprice.com/Product?c_id=102&cp_id=10250&cs_id=1025005&p_id=6052&seq=1&format=2)
+## [1 or 2 -- 50 foot HDMI+Ethernet Cables](http://www.monoprice.com/Product?c_id=102&cp_id=10250&cs_id=1025005&p_id=6052&seq=1&format=2)
 ![hdmi cord](http://images.monoprice.com/productmediumimages/60521.jpg)
 
-## [2 to 5 10 foot HDMI+Ethernet Cables](http://www.monoprice.com/Product?c_id=102&cp_id=10250&cs_id=1025502&p_id=9304&seq=1&format=2)
+## [2 to 5 -- 10 foot HDMI+Ethernet Cables](http://www.monoprice.com/Product?c_id=102&cp_id=10250&cs_id=1025502&p_id=9304&seq=1&format=2)
 ![hdmi cords](http://images.monoprice.com/productmediumimages/93041.jpg)
 
+## [1 or 2 -- 75 foot Ethernet Cables](http://www.monoprice.com/Product?c_id=102&cp_id=10232&cs_id=1023214&p_id=5026&seq=1&format=2)
+![ethernet cord](http://images.monoprice.com/productmediumimages/50261.jpg)
+
+## [2 to 5 --  5 foot ethernet cords](http://www.monoprice.com/Product?c_id=102&cp_id=10232&cs_id=1023206&p_id=3426&seq=1&format=2)
+![ethernet cord](http://images.monoprice.com/productmediumimages/50261.jpg)
 
 
 Note none of these have to be what is listed, they are just suggestions.  
