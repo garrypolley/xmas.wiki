@@ -31,9 +31,9 @@ Welcome to the Christmas List wiki for Garry.
 ## [Mac Pro](http://www.apple.com/mac-pro/specs/#buystrip)
 ![inside of mac pro](http://images.apple.com/mac-pro/images/static/memory_2x.jpg)
 
-## [Computer parts](https://secure.newegg.com/WishList/MySavedWishDetail.aspx?ID=20719191)
+## [Computer parts](http://secure.newegg.com/WishList/PublicWishDetail.aspx?WishListNumber=20719191)
 The parts are specific to the link above for the coolest gaming PC ever (well currently).
-![pc tower](https://ssl-images.newegg.com/ProductImageCompressAll/11-146-100-02.jpg) 
+![pc tower](http://images17.newegg.com/is/image/newegg/11-119-213-Z11) 
 
 ## [Jelly Beans](http://www2.costco.com/Browse/Product.aspx?prodid=10251154&whse=BD_823&topnav=b&cat=10011&hierPath=9894*10011*&lang=en-US)
 ![jelly belly](http://content.costco.com/Images/Content/Product/12173b.jpg)
