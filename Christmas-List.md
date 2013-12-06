@@ -81,4 +81,7 @@ The parts are specific to the link above for the coolest gaming PC ever (well cu
 ## [Ninja Blender](http://www.homedepot.com/p/Ninja-Master-Prep-Pro-48-oz-Blender-QB1004/202569141#.Upo6I2RDvDg)
 ![ninja blender](http://www.homedepot.com/catalog/productImages/1000/28/287d5bb3-0312-4acb-8ab5-a2ffa942fa90_1000.jpg)
 
+## [Deep Fryer](http://www.amazon.com/Presto-05450-DualDaddy-Electric-Fryer/dp/B0000DAZ72/ref=zg_tr_289918_4)
+![fryer](http://ecx.images-amazon.com/images/I/61gatuJWB%2BL._SX522_.jpg)
+
 Note none of these have to be what is listed, they are just suggestions.  
