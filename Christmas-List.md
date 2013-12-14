@@ -87,4 +87,7 @@ The parts are specific to the link above for the coolest gaming PC ever (well cu
 ## Induction cooktop [main site](http://www.nuwavecooktop.com/) or [amazon](http://www.amazon.com/Nuwave-PIC-Precision-Induction-Cooktop/dp/B00DP6BJE2)
 ![induction cooktop](http://www.nuwavecooktop.com/common/PNM2-02/img/hqQualImg.jpg)
 
+## [Rocksmith PC Version](http://rocksmith.ubi.com/rocksmith/en-US/buy/index.aspx#rock2014)
+![rocksmith game](http://static9.cdn.ubi.com/resource/en-US/game/rocksmith2014/rocksmith2014/Rosm-Fixed-Boxshot_99823.jpg)
+
 Note none of these have to be what is listed, they are just suggestions.  
