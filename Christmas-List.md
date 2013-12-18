@@ -1,5 +1,8 @@
 Welcome to the Christmas List wiki for Garry.
 
+## [Record Player](http://www.amazon.com/Crosley-CR6019A-RE-Executive-Portable-Turntable/dp/B00COS4WGY/ref=sr_1_3?m=ATVPDKIKX0DER&s=aht&ie=UTF8&qid=1387324850&sr=1-3)
+![record player](http://ecx.images-amazon.com/images/I/41zfCD6fy%2BL.jpg)
+
 ## [iTunes gift card](http://store.apple.com/us/personalize/itunes)
 ![itunes giftcard](http://store.storeimages.cdn-apple.com/3656/as-images.apple.com/is/image/AppleInc/2012-giftcards-itunes-green-50_GEO_US?wid=460&hei=292&fmt=png-alpha&qlt=80&op_sharpen=0&resMode=bicub&op_usm=0.5,0.5,0,0&iccEmbed=0&layer=comp&.v=1380573718123)
 
