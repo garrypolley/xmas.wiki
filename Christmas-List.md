@@ -26,9 +26,6 @@ The parts are specific to the link above for the coolest gaming PC ever (well cu
 ## [Bacon](http://www2.costco.com/Browse/Product.aspx?Prodid=10275922&whse=bd_827&Ne=4000000&eCat=bd_827|11122|11277|11999&N=4007680&Mo=9&pos=0&No=8&Nr=P_CatalogName:BD_827&cat=11999&Ns=P_Price|1||P_SignDesc1&lang=en-US&Sp=C&ec=BD_827-EC4465-Cat11122&topnav=bdoff)
 ![bacon](http://content.costco.com/Images/Content/Product/10500b.jpg)
 
-## [Kitchen Knives](http://www.amazon.com/Ginsu-Chikara-8-Piece-Stainless-Bamboo/dp/B0016J4230)
-![knives](http://ecx.images-amazon.com/images/I/413253UfQML._SY355_.jpg)
-
 ## [Nordstrom Rack giftcard](http://shop.nordstrom.com/s/nordstrom-rack-classic-green-dot-gift-card/3311633)
 ![gift card](http://g.nordstromimage.com/imagegallery/store/product/Large/13/_6939113.jpg)
 
