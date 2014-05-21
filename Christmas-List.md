@@ -1,8 +1,5 @@
 Welcome to the Christmas List wiki for Garry.
 
-## [Ping Pong Paddle](http://www.amazon.com/Killerspin-106-02-Series-Kido-Edition-Straight/dp/B0046H6ESK/)
-![paddle](http://ecx.images-amazon.com/images/I/51pfjPmWbPL._SL1500_.jpg)
-
 ## [iTunes gift card](http://store.apple.com/us/personalize/itunes)
 ![itunes giftcard](http://store.storeimages.cdn-apple.com/3656/as-images.apple.com/is/image/AppleInc/2012-giftcards-itunes-green-50_GEO_US?wid=460&hei=292&fmt=png-alpha&qlt=80&op_sharpen=0&resMode=bicub&op_usm=0.5,0.5,0,0&iccEmbed=0&layer=comp&.v=1380573718123)
 
