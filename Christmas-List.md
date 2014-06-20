@@ -16,10 +16,6 @@ Welcome to the Christmas List wiki for Garry.
 ## [Mac Pro](http://www.apple.com/mac-pro/specs/#buystrip)
 ![inside of mac pro](http://images.apple.com/mac-pro/images/static/memory_2x.jpg)
 
-## [Computer parts](http://secure.newegg.com/WishList/PublicWishDetail.aspx?WishListNumber=20719191)
-The parts are specific to the link above for the coolest gaming PC ever (well currently).
-![pc tower](http://images17.newegg.com/is/image/newegg/11-119-213-Z11) 
-
 ## [Jelly Beans](http://www2.costco.com/Browse/Product.aspx?prodid=10251154&whse=BD_823&topnav=b&cat=10011&hierPath=9894*10011*&lang=en-US)
 ![jelly belly](http://content.costco.com/Images/Content/Product/12173b.jpg)
 
@@ -32,11 +28,14 @@ The parts are specific to the link above for the coolest gaming PC ever (well cu
 ## [Sodas](http://www.boylanbottling.com/cane-sugar-sodas/)
 ![soda](http://www.boylanbottling.com/wp-content/uploads/2012/10/creamy-red-birth-beer-150x168.jpg)
 
-## A few surge protectors this [one](http://www.monoprice.com/Product/?c_id=109&cp_id=10912&cs_id=1091201&p_id=9290&seq=1&format=2#description) or this [one](http://www.monoprice.com/Product/?c_id=109&cp_id=10912&cs_id=1091201&p_id=9289&seq=1&format=2#description)
+## A few surge protectors like this [one](http://www.monoprice.com/Product/?c_id=109&cp_id=10912&cs_id=1091201&p_id=9290&seq=1&format=2#description) or this [one](http://www.monoprice.com/Product/?c_id=109&cp_id=10912&cs_id=1091201&p_id=9289&seq=1&format=2#description)
 ![big one](http://images.monoprice.com/productmediumimages/92891.jpg)
 ![cool one](http://images.monoprice.com/productmediumimages/92901.jpg)
 
 ## [Rocksmith PC Version](http://rocksmith.ubi.com/rocksmith/en-US/buy/index.aspx#rock2014)
 ![rocksmith game](http://static9.cdn.ubi.com/resource/en-US/game/rocksmith2014/rocksmith2014/Rosm-Fixed-Boxshot_99823.jpg)
+
+## [Pebble Watch](https://getpebble.com/checkout)
+![pebble watch](https://d3rrgxxoyz0alr.cloudfront.net/assets/product/pebble-device-red-c10ac2666b866bba82eca0a98995c2eb.png)
 
 Note none of these have to be what is listed, they are just suggestions.  
