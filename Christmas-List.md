@@ -40,8 +40,8 @@ Welcome to the Christmas List wiki for Garry.
 ## [Nordstrom Rack giftcard](http://shop.nordstrom.com/s/nordstrom-rack-classic-green-dot-gift-card/3311633)
 ![gift card](http://g.nordstromimage.com/imagegallery/store/product/Large/13/_6939113.jpg)
 
-## [Sodas](http://www.boylanbottling.com/cane-sugar-sodas/)
-![soda](http://www.boylanbottling.com/wp-content/uploads/2012/10/creamy-red-birth-beer-150x168.jpg)
+## [Sodas](https://www.boylanbottling.com/product-category/cane-sugar/)
+![soda](https://boylanv2.s3.amazonaws.com/wp-content/uploads/2012/09/creme-2.jpg)
 
 ## A few surge protectors like this [one](http://www.monoprice.com/Product/?c_id=109&cp_id=10912&cs_id=1091201&p_id=9290&seq=1&format=2#description) or this [one](http://www.monoprice.com/Product/?c_id=109&cp_id=10912&cs_id=1091201&p_id=9289&seq=1&format=2#description)
 ![big one](http://images.monoprice.com/productmediumimages/92891.jpg)
