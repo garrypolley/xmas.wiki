@@ -1,6 +1,10 @@
 Welcome to the Christmas List wiki for Garry.
 
 
+## [Jedi Outfit](http://www.amazon.com/Kenobi-Hooded-Cosplay-Costume-Version/dp/B00LQGHCIA/)
+
+![jedi-outfit](http://ecx.images-amazon.com/images/I/51fWjJFW9NL._UX522_.jpg)
+
 ## [T-Shirts](http://www.american-giant.com/mens-short-sleeve-t-shirt.html) Large any color
 ![t-shirt](http://www.american-giant.com/media/catalog/product/cache/1/image/1160x1160/9df78eab33525d08d6e5fb8d27136e95/m/2/m2_2b_1_black_modelfront_4.jpg)
 
