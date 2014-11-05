@@ -40,7 +40,7 @@ I would probably need the medium size band.
 ## [Jelly Beans](http://www2.costco.com/Browse/Product.aspx?prodid=10251154&whse=BD_823&topnav=b&cat=10011&hierPath=9894*10011*&lang=en-US)
 ![jelly belly](http://content.costco.com/Images/Content/Product/12173b.jpg)
 
-## [iTunes gift card](http://store.apple.com/us/personalize/itunes)
+## [iTunes gift card](http://store.apple.com/us_smb_78313/buy-mac/mac-pro)
 ![itunes giftcard](http://store.storeimages.cdn-apple.com/3656/as-images.apple.com/is/image/AppleInc/2012-giftcards-itunes-green-50_GEO_US?wid=460&hei=292&fmt=png-alpha&qlt=80&op_sharpen=0&resMode=bicub&op_usm=0.5,0.5,0,0&iccEmbed=0&layer=comp&.v=1380573718123)
 
 ## [Bacon](http://www2.costco.com/Browse/Product.aspx?Prodid=10275922&whse=bd_827&Ne=4000000&eCat=bd_827|11122|11277|11999&N=4007680&Mo=9&pos=0&No=8&Nr=P_CatalogName:BD_827&cat=11999&Ns=P_Price|1||P_SignDesc1&lang=en-US&Sp=C&ec=BD_827-EC4465-Cat11122&topnav=bdoff)
