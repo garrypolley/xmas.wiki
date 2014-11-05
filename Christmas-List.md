@@ -34,7 +34,7 @@ I would probably need the medium size band.
 ![stick and find](https://www.sticknfind.com/Files/Products/df9e7d9d-5a27-4736-b24d-9ad3cb9923ea.jpg)
 
 
-## [Mac Pro](http://www.apple.com/mac-pro/specs/#buystrip)
+## [Mac Pro](http://store.apple.com/us_smb_78313/buy-mac/mac-pro)
 ![inside of mac pro](http://images.apple.com/mac-pro/images/static/memory_2x.jpg)
 
 ## [Jelly Beans](http://www2.costco.com/Browse/Product.aspx?prodid=10251154&whse=BD_823&topnav=b&cat=10011&hierPath=9894*10011*&lang=en-US)
