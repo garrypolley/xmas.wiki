@@ -1,6 +1,11 @@
 Welcome to the Christmas List wiki for Garry.
 
 
+## [Microsoft Band](http://www.microsoftstore.com/store/msusa/en_US/pdp/productID.308308800#buy-product)
+I would probably need the medium size band.
+
+![band](http://dri1.img.digitalrivercontent.net/Storefront/Company/msintl/images/English/en-INTL-Kronos-4M5-00001/spin/en-INTL-Kronos-4M5-00001-SP05.jpg)
+
 ## [Jedi Outfit](http://www.amazon.com/Kenobi-Hooded-Cosplay-Costume-Version/dp/B00LQGHCIA/)
 
 ![jedi-outfit](http://ecx.images-amazon.com/images/I/51fWjJFW9NL._UX522_.jpg)
