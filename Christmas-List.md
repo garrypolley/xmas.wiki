@@ -1,5 +1,7 @@
 Welcome to the Christmas List wiki for Garry.
 
+## [Wish List on Amazon](http://amzn.com/w/1Z6AR0GAOSFNL)
+I have an Amazon wishlist that's mostly books and technical stuff, but it's all stuff I'd be happy getting.
 
 ## [Microsoft Band](http://www.microsoftstore.com/store/msusa/en_US/pdp/productID.308308800#buy-product)
 I would probably need the medium size band.
