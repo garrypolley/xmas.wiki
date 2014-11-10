@@ -1,5 +1,9 @@
 Welcome to the Christmas List wiki for Garry.
 
+## [disc golf bag](https://store.grip-eq.com/2014-Tour-Bag/)
+The specific color is red/orange.
+![bag](https://store.grip-eq.com/images/W/Grip1.5Front_OrangeWEB.jpg)
+
 ## [Wish List on Amazon](http://amzn.com/w/1Z6AR0GAOSFNL)
 I have an Amazon wishlist that's mostly books and technical stuff, but it's all stuff I'd be happy getting.
 
