@@ -1,5 +1,9 @@
 Welcome to the Christmas List wiki for Garry.
 
+## [Tea Cups](http://www.amazon.com/Le-Creuset-Stoneware-Espresso-Saucers/dp/B006Y40L6E)
+These are rather specific to try and match my current tea pot, and because the paper cups I use don't hold heat well.
+![cups](http://ecx.images-amazon.com/images/I/415jnP8nyyL.jpg)
+
 ## [disc golf bag](https://store.grip-eq.com/2014-Tour-Bag/)
 The specific color is red/orange.
 ![bag](https://store.grip-eq.com/images/W/Grip1.5Front_OrangeWEB.jpg)
