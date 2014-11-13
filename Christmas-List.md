@@ -1,5 +1,8 @@
 Welcome to the Christmas List wiki for Garry.
 
+## [Technical Books](https://pragprog.com/wishlist/garry-polley-181389-2c19af2c51)
+This is a wish list on web site called pragprog.com  They have a lot of technical books.  I've liked everyone I've gotten so far.  I selected specific books I want on that list also, if it can be gifted that would be great.  Having physical and digital is desired if possible.
+
 ## [Tea Cups](http://www.amazon.com/Le-Creuset-Stoneware-Espresso-Saucers/dp/B006Y40L6E)
 These are rather specific to try and match my current tea pot, and because the paper cups I use don't hold heat well.
 ![cups](http://ecx.images-amazon.com/images/I/415jnP8nyyL.jpg)
