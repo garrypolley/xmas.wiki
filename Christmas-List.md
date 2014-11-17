@@ -1,5 +1,11 @@
 Welcome to the Christmas List wiki for Garry.
 
+## Zip Hoodies
+There are a lot of options.  The following are ones that caught my eye.
+
+1. ![hoodie](http://www.american-giant.com/media/catalog/product/cache/1/image/1160x1160/9df78eab33525d08d6e5fb8d27136e95/m/1/m1-1a-1_navy_modelfront_1.jpg)  [American Giant](http://www.american-giant.com/mens-heavyweight-full-zip-hooded-sweatshirt-product.html) Large -- Navy
+2. ![hoodie](http://ecx.images-amazon.com/images/I/910MVR6IoVL._UX522_.jpg) [Amazon](http://www.amazon.com/Carhartt-Heavyweight-Hooded-Zip-Front-Sweatshirt/dp/B00A51XIJY/ref=pd_sim_a_9?ie=UTF8&refRID=0QNN1WY0RKG6G0GB7XCS) Large -- Dark Green
+
 ## [Technical Books](https://pragprog.com/wishlist/garry-polley-181389-2c19af2c51)
 This is a wish list on web site called pragprog.com  They have a lot of technical books.  I've liked everyone I've gotten so far.  I selected specific books I want on that list also, if it can be gifted that would be great.  Having physical and digital is desired if possible.
 
