@@ -1,5 +1,8 @@
 Welcome to the Christmas List wiki for Garry.
 
+## [Wood Pellet Grill](http://www.costco.com/Traeger-Century-Wood-Pellet-Grill.product.100110121.html)
+![grill](http://images.costco-static.com/image/media/oos350-833852-847__2.jpg)
+
 ## Zip Hoodies
 There are a lot of options.  The following are ones that caught my eye.
 
