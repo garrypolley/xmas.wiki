@@ -13,8 +13,8 @@ There are a lot of options.  The following are ones that caught my eye.
 ## [Technical Books](https://pragprog.com/wishlist/garry-polley-181389-2c19af2c51)
 This is a wish list on web site called pragprog.com  They have a lot of technical books.  I've liked everyone I've gotten so far.  I selected specific books I want on that list also, if it can be gifted that would be great.  Having physical and digital is desired if possible.
 
-## [Wish List on Amazon](http://amzn.com/w/1Z6AR0GAOSFNL)
-I have an Amazon wishlist that's mostly books and technical stuff, but it's all stuff I'd be happy getting.
+## [Wish List on Amazon](http://amzn.com/w/10CVCPMVP3E7N)
+I have an Amazon wishlist it's got stuff on it too.
 
 ## [Jedi Outfit](http://www.amazon.com/Kenobi-Hooded-Cosplay-Costume-Version/dp/B00LQGHCIA/)
 
